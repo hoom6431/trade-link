@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Trade Link؛ پل ارتباط تجاری جهانی برای معرفی خریداران، فروشندگان و ارائه‌دهندگان خدمات.">
+<title>Trade Link | پل ارتباط تجاری جهانی</title>
+<style>
+:root{--navy:#102b46;--blue:#1479bd;--sky:#eaf5ff;--ink:#17263a;--muted:#607187;--line:#dce6ef;--bg:#f4f7fb;--white:#fff;--green:#167b62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+a{color:inherit}.topnote{background:#fff7e8;color:#704b12;text-align:center;padding:8px 14px;font-size:13px;border-bottom:1px solid #f0dfc2}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #102b4620}
+.nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-size:25px;font-weight:800;letter-spacing:.2px;text-decoration:none;white-space:nowrap}.brand span{color:#55b7ff}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;color:#eaf3fb;font-size:14px}nav a:hover{color:#8ed0ff}
+.actions{display:flex;gap:9px;align-items:center}.btn{display:inline-block;text-decoration:none;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.btn-primary{background:var(--blue);color:white}.btn-light{background:white;color:var(--navy)}.btn-outline{border:1px solid #a9c5dc;color:white;background:transparent}
+.hero{background:linear-gradient(125deg,#e7f4ff 0%,#fff 58%,#e9f2fb 100%);padding:62px 20px 52px}
+.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.35fr .85fr;gap:30px;align-items:center}
+.eyebrow{display:inline-block;color:#126da9;background:#d9efff;padding:5px 12px;border-radius:30px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.45;margin:14px 0;color:#102b46}
+.lead{font-size:17px;color:#52677d;max-width:700px}.hero-visual{background:linear-gradient(145deg,#123b60,#1b6d9d);border-radius:24px;padding:28px;color:white;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px #153d5d24}
+.hero-visual .globe{font-size:56px;line-height:1}.hero-visual strong{font-size:23px}.hero-visual small{color:#d7eafb}
+.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.section{padding:34px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:18px}
+h2{font-size:25px;color:#102b46;margin:0 0 5px}.sub{color:var(--muted);font-size:14px;margin:0}
+.ad-grid,.category-grid,.listing-grid,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ad-card,.category,.listing,.step,.panel{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #18334b08}
+.ad-art{height:150px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;color:white;background:linear-gradient(135deg,#145b86,#53a6cf)}
+.ad-card:nth-child(2) .ad-art{background:linear-gradient(135deg,#584a91,#a18bd2)}.ad-card:nth-child(3) .ad-art{background:linear-gradient(135deg,#176c58,#70b69a)}
+.ad-art b{font-size:22px}.ad-body{padding:15px}.ad-body h3,.listing h3{margin:0 0 5px;font-size:17px}.ad-body p,.listing p{margin:0;color:var(--muted);font-size:13px}
+.tag{display:inline-block;border-radius:30px;background:#edf5fb;color:#235a80;padding:3px 9px;font-size:11px}
+.category{padding:18px}.category .emoji{font-size:27px}.category h3{margin:6px 0 3px;font-size:16px}.category p{margin:0;color:var(--muted);font-size:13px}
+.searchbar{display:grid;grid-template-columns:1fr 190px auto;gap:9px;background:white;border:1px solid var(--line);padding:12px;border-radius:15px}
+input,select{width:100%;border:1px solid #ccd9e5;border-radius:9px;padding:12px 13px;font:inherit;background:white;color:var(--ink)}
+.listing{padding:17px}.listing-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}.listing .country{color:#6c7d8f;font-size:12px}
+.notice{background:#fff8e9;border:1px solid #f0dfbd;border-radius:12px;padding:12px 14px;color:#76551e;font-size:13px;margin-top:15px}
+.panel{padding:22px}.steps{grid-template-columns:repeat(3,1fr)}.step{padding:18px}.step b{display:block;color:#176b9f;margin-bottom:5px}.step p{margin:0;color:var(--muted);font-size:13px}
+.cta{background:var(--navy);color:white;border-radius:20px;padding:27px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.cta h2{color:white}.cta p{margin:5px 0 0;color:#d4e4f2}
+footer{background:#0b2035;color:#d7e4f0;margin-top:25px;padding:30px 20px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner p{margin:4px 0;color:#aebfd0;font-size:13px}
+.empty{display:none;padding:18px;text-align:center;color:var(--muted);background:white;border:1px dashed var(--line);border-radius:12px}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero{padding:38px 16px}.hero-visual{min-height:180px}.ad-grid,.category-grid,.listing-grid,.steps{grid-template-columns:1fr 1fr}.searchbar{grid-template-columns:1fr}.nav{padding:12px 15px}nav{gap:12px}.actions{width:100%}.actions .btn{flex:1;text-align:center}}
+@media(max-width:480px){.ad-grid,.category-grid,.listing-grid,.steps{grid-template-columns:1fr}.brand{font-size:22px}nav{width:100%;justify-content:space-between}.hero-visual{display:none}}
+</style>
+</head>
+<body>
+<div class="topnote">Trade Link در مرحله راه‌اندازی آزمایشی است؛ نمونه‌های بازار این صفحه آگهی واقعی کاربران نیستند.</div>
+<header><div class="nav">
+<a class="brand" href="#">🌐 Trade <span>Link</span></a>
+<nav><a href="#ads">ویترین تبلیغات</a><a href="#market">بازار تجاری</a><a href="#how">نحوه فعالیت</a><a href="#about">درباره ما</a></nav>
+<div class="actions"><a class="btn btn-outline" href="#join">ثبت علاقه‌مندی</a><a class="btn btn-light" href="#market">مشاهده بازار</a></div>
+</div></header>
+<section class="hero"><div class="hero-inner">
+<div><span class="eyebrow">پل ارتباط تجاری جهانی</span><h1>راهی ساده‌تر برای پیدا کردن شریک تجاری</h1>
+<p class="lead">Trade Link بستری برای معرفی خریداران، فروشندگان و ارائه‌دهندگان خدمات در کشورهای مختلف است؛ تا فرصت‌های تجاری را پیدا کنند و برای مذاکره مستقیم ارتباط بگیرند.</p>
+<div class="hero-buttons"><a class="btn btn-primary" href="#market">کاوش دسته‌بندی‌ها</a><a class="btn btn-light" href="#join">اعلام علاقه‌مندی</a></div></div>
+<div class="hero-visual"><div class="globe">🌍</div><strong>از بازار محلی تا ارتباط جهانی</strong><small>کالاها • خدمات • عمده‌فروشی • خرده‌فروشی</small></div>
+</div></section>
+<main class="wrap">
+<section class="section" id="ads"><div class="section-head"><div><h2>ویترین تبلیغات جهانی</h2><p class="sub">جایگاه‌هایی برای معرفی برندها، شرکت‌ها و وب‌سایت‌ها</p></div><span class="tag">جایگاه‌های نمونه</span></div>
+<div class="ad-grid">
+<article class="ad-card"><div class="ad-art"><span>جایگاه تصویری</span><b>معرفی برند و محصول</b><span>TRADE LINK ADS</span></div><div class="ad-body"><h3>تبلیغات تصویری</h3><p>بنر و پوستر کسب‌وکارها؛ پس از فعال‌شدن سامانه تبلیغات.</p></div></article>
+<article class="ad-card"><div class="ad-art"><span>جایگاه ویدئویی</span><b>داستان برند شما</b><span>TRADE LINK ADS</span></div><div class="ad-body"><h3>تبلیغات ویدئویی</h3><p>نمایش ویدئو با انتخاب بازدیدکننده؛ بدون پخش خودکار صدا.</p></div></article>
+<article class="ad-card"><div class="ad-art"><span>معرفی وب‌سایت</span><b>کسب‌وکار خود را معرفی کنید</b><span>TRADE LINK ADS</span></div><div class="ad-body"><h3>معرفی سایت و خدمات</h3><p>معرفی لینک و خدمات شرکت‌ها با رضایت و مجوز صاحب محتوا.</p></div></article>
+</div><div class="notice">این جایگاه‌ها فعلاً نمونه طراحی هستند. ثبت سفارش، پرداخت و نمایش تبلیغات مشتریان هنوز فعال نشده است؛ محتوای اشخاص یا وب‌سایت‌های دیگر بدون اجازه بازنشر نمی‌شود.</div></section>
+<section class="section" id="market"><div class="section-head"><div><h2>دسته‌بندی بازار</h2><p class="sub">گروه‌های اصلی کالا و خدمات قابل معرفی در Trade Link</p></div></div>
+<div class="category-grid">
+<div class="category"><span class="emoji">🌾</span><h3>کشاورزی و مواد غذایی</h3><p>محصولات کشاورزی، مواد غذایی و فرآورده‌ها</p></div>
+<div class="category"><span class="emoji">🥜</span><h3>خشکبار و محصولات ویژه</h3><p>پسته، خرما، کشمش، زعفران و عسل</p></div>
+<div class="category"><span class="emoji">👔</span><h3>پوشاک و منسوجات</h3><p>پوشاک، پارچه و محصولات نساجی</p></div>
+<div class="category"><span class="emoji">🏗️</span><h3>صنعت و ساختمان</h3><p>تجهیزات، مواد اولیه و مصالح</p></div>
+<div class="category"><span class="emoji">🧺</span><h3>صنایع‌دستی و خانه</h3><p>محصولات دست‌ساز و لوازم خانگی</p></div>
+<div class="category"><span class="emoji">🚚</span><h3>خدمات و حمل‌ونقل</h3><p>خدمات تجاری، لجستیک و پشتیبانی</p></div>
+</div></section>
+<section class="section"><div class="section-head"><div><h2>نمونه آگهی‌های بازار</h2><p class="sub">صرفاً برای نمایش چیدمان و قابلیت جست‌وجو؛ داده واقعی کاربران نیستند.</p></div></div>
+<div class="searchbar"><input id="q" placeholder="جست‌وجوی نمونه کالا یا خدمت..." aria-label="جست‌وجو"><select id="kind" aria-label="نوع آگهی"><option value="">همه نوع‌ها</option><option value="فروش">فروشنده</option><option value="نیاز">خریدار</option></select><button class="btn btn-primary" id="searchBtn">جست‌وجو</button></div>
+<div class="listing-grid" id="listings" style="margin-top:15px">
+<article class="listing" data-kind="فروش" data-text="کشمش سبز خشکبار ایران"><div class="listing-top"><span class="tag">فروشنده نمونه</span><span class="country">ایران</span></div><h3>کشمش سبز</h3><p>نمونه معرفی محصول خشکبار برای بازار عمده.</p></article>
+<article class="listing" data-kind="نیاز" data-text="خرما مواد غذایی عمان"><div class="listing-top"><span class="tag">خریدار نمونه</span><span class="country">عمان</span></div><h3>خرما</h3><p>نمونه درخواست خرید محصول غذایی.</p></article>
+<article class="listing" data-kind="فروش" data-text="زعفران کشاورزی ایران"><div class="listing-top"><span class="tag">فروشنده نمونه</span><span class="country">ایران</span></div><h3>زعفران</h3><p>نمونه معرفی محصول کشاورزی بسته‌بندی‌شده.</p></article>
+</div><div class="empty" id="empty">موردی در نمونه‌های نمایشی پیدا نشد.</div>
+<div class="notice">جست‌وجوی این بخش فقط در سه نمونه نمایشی بالا انجام می‌شود و هنوز به بانک اطلاعاتی مرکزی متصل نیست.</div></section>
+<section class="section" id="how"><div class="section-head"><div><h2>Trade Link چگونه کار می‌کند؟</h2><p class="sub">مدل فعالیت موردنظر سامانه</p></div></div>
+<div class="steps"><div class="step"><b>۱. معرفی</b><p>خریدار یا فروشنده اطلاعات مجاز کالا، نیاز یا خدمات خود را ثبت می‌کند.</p></div><div class="step"><b>۲. جست‌وجو و تطبیق</b><p>طرفین فرصت‌های مرتبط را پیدا می‌کنند و برای ارتباط درخواست می‌دهند.</p></div><div class="step"><b>۳. ارتباط مستقیم</b><p>پس از فعال‌شدن خدمات، اطلاعات مجاز با رضایت صاحب آن ارائه می‌شود.</p></div></div></section>
+<section class="section" id="join"><div class="cta"><div><h2>برای همکاری در Trade Link علاقه‌مندید؟</h2><p>برای اطلاع از آغاز ثبت‌نام و امکانات نسخه بعدی، علاقه‌مندی خود را اعلام کنید.</p></div><a class="btn btn-light" href="mailto:">فعلاً فرم آنلاین فعال نیست</a></div>
+<p class="notice">ثبت‌نام و ارسال اطلاعات هنوز فعال نیست. لطفاً در این نسخه اطلاعات شخصی یا محرمانه وارد نکنید.</p></section>
+<section class="section" id="about"><div class="panel"><h2>درباره Trade Link</h2><p>Trade Link یک بستر معرفی و ارتباط تجاری است و خودِ سامانه خریدار یا فروشنده کالا نیست. مذاکره، بررسی اعتبار طرف مقابل، قرارداد، پرداخت کالا، کیفیت، مجوزها و تحویل بر عهده خریدار و فروشنده است. سامانه موفقیت معامله را تضمین نمی‌کند. اطلاعات تماس و هویتی اشخاص باید فقط با رضایت آنان منتشر شود.</p></div></section>
+</main>
+<footer><div class="footer-inner"><div><strong style="font-size:22px">🌐 Trade Link</strong><p>پل ارتباط تجاری جهانی</p></div><div><strong>وضعیت نسخه</strong><p>نسخه آزمایشی منتشرشده</p><p>ثبت‌نام، آگهی واقعی و پرداخت: در دست توسعه</p></div><div><strong>اصول فعالیت</strong><p>حفظ حریم خصوصی • رضایت صاحب اطلاعات • شفافیت در معامله</p></div></div></footer>
+<script>
+const q=document.getElementById('q'),kind=document.getElementById('kind'),cards=[...document.querySelectorAll('.listing')],empty=document.getElementById('empty');
+function filter(){let term=q.value.trim().toLowerCase(),k=kind.value,shown=0;cards.forEach(c=>{let ok=(!term||c.dataset.text.toLowerCase().includes(term)||c.innerText.toLowerCase().includes(term))&&(!k||c.dataset.kind===k);c.style.display=ok?'block':'none';if(ok)shown++});empty.style.display=shown?'none':'block'}
+document.getElementById('searchBtn').addEventListener('click',filter);q.addEventListener('keydown',e=>{if(e.key==='Enter')filter()});kind.addEventListener('change',filter);
+</script>
+</body></html>
